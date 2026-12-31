@@ -125,12 +125,6 @@ A digital application for tracking card game scores.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mahfuz726&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub statistics"/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahfuz726&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top languages"/>
-
-<br/>
-
 <img width="85%" src="https://streak-stats.demolab.com/?user=Mahfuz726&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 
 </div>
